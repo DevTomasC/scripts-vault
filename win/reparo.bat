@@ -1,4 +1,12 @@
 @echo off
+
+echo ============================================
+echo Esse script foi criado por: Tomas Correa
+echo GitHub: DevTomasC
+echo Todos os creditos ao criador
+echo ============================================
+echo.
+
 :: Verifica se o script esta sendo executado como Administrador
 net session >nul 2>&1
 if %errorLevel% == 0 (
@@ -37,6 +45,6 @@ echo.
 echo ============================================
 echo   PROCEDIMENTOS CONCLUIDOS
 echo ============================================
-echo O sistema precisa ser reiniciado para concluir o reparo do Disco C.
-echo.
-pause
+echo Pressione qualquer tecla para reiniciar o PC.
+pause >nul
+shutdown /r /t 0
