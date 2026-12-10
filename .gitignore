@@ -1,0 +1,7 @@
+# Relatórios gerados pelos scripts
+relatorio-*.txt
+site_assets/
+
+__pycache__/
+*.pyc
+logs_sentinel_*/
